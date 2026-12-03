@@ -1,0 +1,8 @@
+*.o
+*.a
+*.gch
+*.pch
+a.out
+.build/
+.DS_Store
+/ft_printf/tests/ft_printf_tests
